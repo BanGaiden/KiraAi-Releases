@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./kira_github_banner_1798673331947.jpg" alt="Kira AI Hero Banner" width="100%" />
+  <img src="./assets/banner.jpg" alt="Kira AI Hero Banner" width="100%" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 | Desktop Launcher (3D VTuber & Chat) | Floating Desktop Orb (Hover Card) |
 | :---: | :---: |
-| ![Desktop Launcher](./kira_launcher_preview_1798673325697.jpg) | ![Floating Desktop Orb](./kira_orb_hover_preview_1798673325412.jpg) |
+| ![Desktop Launcher](./assets/launcher.jpg) | ![Floating Desktop Orb](./assets/orb.jpg) |
 
 ---
 
