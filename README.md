@@ -98,3 +98,8 @@
 
 - All memories, chats, books, custom avatars, and API keys stay **100% local on your PC** (`%LOCALAPPDATA%\Kira\`). / Tüm hafızan, kitapların, avatarların ve API anahtarların **yalnızca kendi bilgisayarında** saklanır.
 - Bug reports & ideas / Hata bildirimi & öneriler: **[Issues](https://github.com/BanGaiden/KiraAi-Releases/issues)**
+
+---
+
+## 🙌 Credits & Special Thanks / Teşekkürler
+- Special thanks to **oznalln** for their help and support! / Yardımları ve desteği için **oznalln**'a özel teşekkürler!
