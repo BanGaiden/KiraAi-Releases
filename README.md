@@ -1,105 +1,125 @@
-<p align="center">
-  <a href="#-english">🇬🇧 English</a> · <a href="#-türkçe">🇹🇷 Türkçe</a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="./assets/banner.jpg" alt="Kira AI Hero Banner" width="100%" />
-</p>
+<img src="assets/banner.jpg" alt="Kira AI Banner" width="100%" />
 
-<p align="center">
-  <a href="https://github.com/BanGaiden/KiraAi-Releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/BanGaiden/KiraAi-Releases?label=Latest%20Release&color=f2c98a&style=for-the-badge" alt="Latest Release" />
-  </a>
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-1f2937?style=for-the-badge" alt="Windows" />
-  <img src="https://img.shields.io/badge/Setup-No%20Python%20Required-10b981?style=for-the-badge" alt="No Python" />
-</p>
+# Kira AI — Personal Bilingual 3D Desktop Companion
 
-### 📸 Interface & Floating Orb Preview / Arayüz & Yüzen Küre Önizlemesi
+**Türkçe & English · Live 3D VRM Avatar · 33 Emotions · Offline-Capable · Anti-Cheat Safe**
 
-| Desktop Launcher (3D VTuber & Chat) | Floating Desktop Orb (Hover Card) |
-| :---: | :---: |
-| ![Desktop Launcher](./assets/launcher.jpg) | ![Floating Desktop Orb](./assets/orb.jpg) |
+[![Latest Release](https://img.shields.io/github/v/release/BanGaiden/KiraAi-Releases?style=for-the-badge&color=E07A5F&label=Latest%20Release)](https://github.com/BanGaiden/KiraAi-Releases/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20(x64)-2B6CB0?style=for-the-badge)](https://github.com/BanGaiden/KiraAi-Releases/releases/latest)
+[![Python Required](https://img.shields.io/badge/Python%20Required-None%20(Standalone%20EXE)-2F855A?style=for-the-badge)](https://github.com/BanGaiden/KiraAi-Releases/releases/latest)
+[![One-Click Update](https://img.shields.io/badge/Auto--Updater-One--Click%20%E2%AC%86%20Update-805AD5?style=for-the-badge)](https://github.com/BanGaiden/KiraAi-Releases/releases/latest)
 
----
+<h3>
+  <a href="#-türkçe">🇹🇷 Türkçe</a> &nbsp;·&nbsp;
+  <a href="#-english">🇬🇧 English</a> &nbsp;·&nbsp;
+  <a href="https://github.com/BanGaiden/KiraAi-Releases/releases/latest">⬇️ Download Latest (Kira_AI_Assistant.zip)</a>
+</h3>
 
-## 🇬🇧 English
-
-**Kira** is a standalone Windows desktop AI companion with persistent local memory, **33 nuanced human emotions**, mixed moods, a **live 3D VTuber (VRM) avatar**, autonomous web research & book reading, and a personality that grows organically from scratch as she talks with you.
-
-### ⬇️ Download & Launch (One Click)
-
-1. Download **`Kira_Arkadas_Paketi.zip`** from the **[Latest Release](https://github.com/BanGaiden/KiraAi-Releases/releases/latest)** page.
-2. Extract the ZIP to any folder (no Python or external dependencies needed).
-3. Double-click **`Kira.exe`**! *(If Windows SmartScreen appears on first launch, click **More info → Run anyway**.)*
-
-### 🌟 Full Feature Set
-
-- 🧠 **Starts Fresh & Evolves With You:** Zero pre-loaded memories or history—her tastes, humor, opinions, journal notes, and boundaries grow naturally through real conversations (with 30-day memory-safe personality rollback).
-- 🎭 **33 Emotions & Dynamic Mood Climate:** Joy, curiosity, melancholy, skepticism, awe, dry wit, shyness, blended emotions, and emotional homeostasis that live-modulate her voice tone, facial micro-expressions, and posture.
-- 🧍‍♀️ **Live 3D VTuber Avatar (VRM 1.0) & Desktop Orb:** Real-time lip-sync, natural eye contact, speech-synced hand gestures, custom `.vrm` model support, Mixamo `.fbx` / `.vrma` & webcam Motion Studio, plus a minimal Floating Desktop Orb when minimized.
-- 🗣️ **Natural Voice Chat (EN + TR Code-Switching):** GPU-accelerated Whisper speech recognition with barge-in support, paired with expressive Fish Audio voices or built-in free offline Piper TTS.
-- 🔍 **Autonomous Curiosity & Web Research:** Searches the web, opens and reads web pages on request, and explores topics she's genuinely curious about while you're away—sharing concise discovery reports later.
-- 💻 **Permission-Gated Desktop Assistant:** Can see your screen when asked, manage files, notes, reminders, scheduled routines, open apps/websites, and run code—with granular per-tool permissions (`Off / Ask / On`) in Settings.
-- 🎵 **Spotify Premium & YouTube Control:** Play, search, pause, or switch songs on Spotify and open YouTube videos by voice or text.
-- 📚 **Autonomous Book & PDF Reading Queue:** Drop multiple PDFs or text books; Kira reads them sequentially in the background, keeps emotional notes & quotes, and naturally references them in conversation.
-- 🔌 **Extensible Integrations:** Built-in MCP server bridge for external tools and optional Telegram mobile bridge to chat with Kira from your phone.
-- 🛡️ **Anti-Cheat Game Safe Mode:** Automatically detects anti-cheat games (LoL, Valorant, PoE 2, etc.) and locks screen capture, window inspection, and input tools for safe gaming.
-- ⬆️ **One-Click Auto-Updates:** Click **`⬆ Update`** in the sidebar whenever a new version drops—your brain & settings in `%LOCALAPPDATA%\Kira\` are 100% preserved.
-
-### 🔑 First-Time API Key Setup (**Settings → Models / Voice**)
-
-| Service | Purpose | Where to Get It |
-|---|---|---|
-| **Google Gemini** *(Recommended)* | Free & fast AI brain | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) |
-| **NVIDIA NIM** *(Free tier)* | High-capability primary model | [build.nvidia.com](https://build.nvidia.com) |
-| **Ollama** *(Optional)* | 100% offline local brain | [ollama.com](https://ollama.com) (`ollama pull qwen3.5:9b`) |
-| **Fish Audio** *(Optional)* | Ultra-expressive cloned voice | [fish.audio](https://fish.audio) *(skip for free offline Piper)* |
-| **Spotify** *(Optional)* | Voice music control (Premium) | [developer.spotify.com](https://developer.spotify.com/dashboard) |
+</div>
 
 ---
 
-## 🇹🇷 Türkçe
+### 📸 Önizleme / Preview
 
-**Kira**, sıradan bir sohbet botu değil; yerel uzun süreli hafızasına, **33 farklı insansı duyguya**, karma ruh hâllerine, **canlı 3D VTuber (VRM) beden diline**, kendi kendine internette araştırma ve kitap okuma yeteneklerine sahip, seninle konuştukça sıfırdan gelişen Windows masaüstü yapay zekâ arkadaşıdır.
-
-### ⬇️ İndir ve Başlat (Tek Tık)
-
-1. **[Son Sürümü İndir (Releases)](https://github.com/BanGaiden/KiraAi-Releases/releases/latest)** sayfasından **`Kira_Arkadas_Paketi.zip`** dosyasını indir.
-2. ZIP'i bilgisayarda bir klasöre çıkar (Python veya ek kütüphane kurmana gerek yok).
-3. **`Kira.exe`** dosyasına çift tıkla! *(Windows ilk açılışta SmartScreen uyarısı verirse **Ek bilgi → Yine de çalıştır** seç.)*
-
-### 🌟 Tüm Özellikler
-
-- 🧠 **Sıfırdan Sana Özel Evrim:** Kira ilk açılışta sıfır hafıza ve sıfır karakter geçmişiyle doğar; seninle konuştukça kendi zevklerini, mizahını, günlük notlarını, fikirlerini ve sınırlarını geliştirir (30 günlük hafıza-güvenli geri alma korumalı).
-- 🎭 **33 Duygu & Dinamik Ruh Hâli:** Neşe, merak, melankoli, şüphecilik, hayranlık, kuru mizah, mahcubiyet ve karma duygular; ruh hâline göre ses tonu, yüz mikro ifadeleri ve beden dili canlı değişir.
-- 🧍‍♀️ **Canlı 3D VTuber Avatar (VRM 1.0) & Masaüstü Küresi:** Gerçek zamanlı dudak senkronizasyonu (lip-sync), doğal göz teması, konuşma vurgulu el jestleri, kendi `.vrm` karakterini / Mixamo `.fbx` / `.vrma` / Webcam Hareket Stüdyosu ekleme desteği ve küçültüldüğünde masaüstünde yaşayan Yüzen Küre.
-- 🗣️ **Doğal Sesli Sohbet (TR + EN Karma):** GPU hızlandırmalı Whisper ses algılama, konuşurken araya girme (barge-in), Fish Audio gerçekçi ses veya ücretsiz dahili Piper sesi.
-- 🔍 **Otonom Merak & İnternet Araştırması:** İstediğin konuları internette arayıp web sayfalarını okuyabilir; ayrıca sen yokken kendi merak ettiği konularda internette dolaşıp araştırma yapar ve sana kısa raporlar sunar.
-- 💻 **İzin Kontrollü Bilgisayar Asistanı:** İstediğinde ekranını görüp analiz edebilir; dosya, not, hatırlatıcı, planlı rutin, uygulama/web sitesi açma ve kod çalıştırma işlemlerini yapar — her yetki **Ayarlar → Araçlar**'dan (`Kapalı / Sor / Açık`) yönetilir.
-- 🎵 **Spotify Premium & YouTube Kontrolü:** Sesli veya yazılı komutla Spotify'da şarkı/çalma listesi açar, duraklatır, değiştirir ve YouTube videolarını açar.
-- 📚 **Arka Planda Otomatik Kitap & PDF Okuma:** Birden fazla PDF/TXT kitabı sıraya dizebilirsin; Kira sen yokken kendi okuyup duygusal notlar ve alıntılar çıkarır, sohbetlerde doğal olarak paylaşır.
-- 🔌 **Genişletilebilir Entegrasyonlar:** Harici araçlar için dahili MCP sunucu köprüsü ve opsiyonel Telegram mobil bağlantısı.
-- 🛡️ **Anti-Cheat Game Safe Mode:** LoL, Valorant, PoE 2 gibi oyunlara girdiğinde ekran yakalama, pencere okuma ve giriş araçlarını otomatik kilitleyerek güvenli oyun deneyimi sağlar.
-- ⬆️ **Tek Tıkla Otomatik Güncelleme:** Yeni sürüm çıktığında sol menüde **`⬆ Güncelle`** butonu belirir; tek tıkla güncellenir ve `%LOCALAPPDATA%\Kira\` içindeki tüm hafızan korunur.
-
-### 🔑 İlk Açılışta API Anahtarı Kurulumu (**Ayarlar → Modeller / Ses**)
-
-| Servis | Ne İşe Yarar? | Nereden Alınır? |
-|---|---|---|
-| **Google Gemini** *(Önerilen)* | Ücretsiz & hızlı yapay zekâ beyni | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) |
-| **NVIDIA NIM** *(Ücretsiz)* | Güçlü ana yapay zekâ modeli | [build.nvidia.com](https://build.nvidia.com) |
-| **Ollama** *(Opsiyonel)* | Tamamen internetsiz yerel beyin | [ollama.com](https://ollama.com) (`ollama pull qwen3.5:9b`) |
-| **Fish Audio** *(Opsiyonel)* | Çok doğal, duygulu klon ses | [fish.audio](https://fish.audio) *(girmezsen ücretsiz Piper çalışır)* |
-| **Spotify** *(Opsiyonel)* | Sesli müzik kontrolü (Premium) | [developer.spotify.com](https://developer.spotify.com/dashboard) |
+<table>
+  <tr>
+    <td align="center" width="66%">
+      <img src="assets/launcher.jpg" alt="Kira AI Desktop Launcher & Live 3D Avatar" width="100%" />
+      <br />
+      <sub><b>Masaüstü Launcher & Canlı 3D VRM Avatar</b> · Desktop Launcher &amp; Live 3D Avatar</sub>
+    </td>
+    <td align="center" width="34%">
+      <img src="assets/orb.jpg" alt="Kira AI Floating Orb Mode" width="100%" />
+      <br />
+      <sub><b>Yüzen Küre Modu</b> · Floating Orb Mode</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🔒 Privacy & Feedback / Gizlilik & Geri Bildirim
+<a id="-türkçe"></a>
+## 🇹🇷 Türkçe — Kira AI Nedir?
 
-- All memories, chats, books, custom avatars, and API keys stay **100% local on your PC** (`%LOCALAPPDATA%\Kira\`). / Tüm hafızan, kitapların, avatarların ve API anahtarların **yalnızca kendi bilgisayarında** saklanır.
-- Bug reports & ideas / Hata bildirimi & öneriler: **[Issues](https://github.com/BanGaiden/KiraAi-Releases/issues)**
+**Kira**, Windows için bağımsız (`Kira.exe`, Python kurulumu gerektirmez) çalışan; kendi hafızasına, 33 canlı duygusuna, 3D VTuber (VRM 1.0) avatarına, doğal sesli sohbete ve oyun güvenli moduna sahip **çift dilli (TR + EN) kişisel yapay zeka arkadaşınızdır.**
+
+Her yeni kurulum **sıfır hafıza ve sıfır kişisel veriyle** başlar; kimsenin sohbet geçmişini veya API anahtarını taşımaz. Tüm hafızanız, kişilik gelişiminiz, kitaplarınız ve ayarlarınız yalnızca kendi bilgisayarınızda `%LOCALAPPDATA%\Kira\` klasöründe saklanır.
+
+### ✨ Öne Çıkan Özellikler
+
+- **🎭 Canlı 3D VTuber Avatar (VRM 1.0) & Hareket Stüdyosu:** Duygulara göre kendiliğinden değişen yüz ifadeleri, doğal bakış, özel `.vrm` avatar yükleme, Mixamo `.fbx`/`.vrma` animasyon desteği, web kamerası ile hareket öğretme (*Motion Studio*) ve masaüstünde süzülen **Yüzen Küre (Floating Orb)** modu.
+- **💛 33 Duygu Modu & Dinamik Ruh Hâli İklimi:** Neşe, merak, kuru mizah, melankoli, şüphecilik, hayranlık, mahcubiyet ve kırgınlık dahil 33 ince duygu + karma duygular + duygusal denge (homeostasis). Ciddi/zor anlarda kara mizahı otomatik kapatıp sahici empatiye geçer.
+- **🧠 Uzun Süreli Hafıza, Bilgi Grafiği & 30 Günlük Geri Alma:** Vektör hafıza + zamansal Bilgi Grafiği (çelişen eski bilgileri tarihçe koruyarak günceller). Kişilik saparsa **hafızanızı ve günlüğünüzü silmeden** 30 gün içindeki herhangi bir sürüme tek tıkla dönebilirsiniz.
+- **🎙️ Doğal Sesli Sohbet (EN + TR) & Barge-In:** Türkçe-İngilizce karışık konuşmayı anlayan Whisper STT, söz kesme (*barge-in*) desteği, ücretsiz dahili çevrimdışı **Piper TTS** ve opsiyonel ultra gerçekçi **Fish Audio** ses desteği.
+- **📚 Otonom Kitap Okuma & Web Araştırması:** Açık erişimli kitapları ve PDF'leri sırayla okuyabilir, okuduğu kitapları tekrar açmadan kütüphanesinde tutar, boş zamanlarında merak ettiği konuları araştırıp rapor çıkarır.
+- **🛡️ Anti-Cheat Güvenli Oyun Modu (Game Safe Mode):** Valorant (Vanguard), League of Legends, Path of Exile 2, Easy Anti-Cheat ve BattlEye oyunlarını anında algılar; ekran yakalama, girdi simülasyonu ve süreç taramasını otomatik kilitleyerek ban riskini sıfırlar.
+- **🖥️ Modern 6 Panelli Masaüstü Arayüzü:** Sohbet, Hafıza, Kişilik, Kitaplar, Araçlar ve Ayarlar çalışma alanları; canlı `EN | TR` dil geçişi, 3 tema ve izin kapılı (`Kapalı / Sor / Açık`) masaüstü araçları.
+- **🎵 Entegrasyonlar & Çoklu Yapay Zeka Beyni:** Spotify Premium & YouTube kontrolü, harici MCP sunucu köprüsü, Telegram mobil köprüsü ve **Google Gemini / NVIDIA NIM / yerel Ollama (`qwen3.5:9b`)** arasında otomatik kesintisiz yedekleme — %100 ücretsiz/yerel kullanım seçeneğiyle.
+- **⬆️ Tek Tık Otomatik Güncelleme:** Yeni sürüm çıktığında sol menüde **`⬆ Güncelle`** belirir; tek tıkla indirir, CRC/güvenlik kontrolünden geçirir ve hafızanıza dokunmadan günceller.
+
+### 🚀 Kurulum (2 Dakikada Hazır)
+
+1. **[Releases](https://github.com/BanGaiden/KiraAi-Releases/releases/latest)** sayfasından **`Kira_AI_Assistant.zip`** dosyasını indirin.
+2. ZIP arşivini bilgisayarınızda istediğiniz bir klasöre **çıkarın** (*Sağ Tık → Tümünü Ayıkla*; Türkçe karakterli klasörler desteklenir).
+3. Çıkan **`Kira_Friend`** klasörüne girip **`Kira.exe`** dosyasına çift tıklayın (Python gerekmez).
+4. Sol menüden **Ayarlar** ekranına girip ücretsiz **Google Gemini** veya **NVIDIA NIM** API anahtarınızı ekleyin *(ya da internet kapalıyken yerel **Ollama** + dahili **Piper** sesiyle tamamen çevrimdışı kullanın)*.
+
+### ⬆️ Güncelleme (Mevcut Kullanıcılar)
+
+- Kira'yı açın → sol menüde beliren **`⬆ Güncelle`** butonuna tıklayın.
+- Tüm hafızanız, karakteriniz, kitaplarınız, özel avatarlarınız ve API anahtarlarınız `%LOCALAPPDATA%\Kira\` içinde olduğu için **tek bir veri bile silinmez.**
+
+### 🔒 Gizlilik & Güvenlik
+
+- Bu repo yalnızca derlenmiş bağımsız sürüm paketlerini barındırır.
+- Paket içinde hiçbir API anahtarı, token veya kişisel veri bulunmaz.
+- Verileriniz yerel bilgisayarınızda kalır ve yalnızca sizin seçtiğiniz yapay zeka sağlayıcısıyla iletişim kurar.
+
+### 🙏 Teşekkür / Credits
+
+- Geliştirme, test ve geri bildirim desteği için **`oznalln`**'a özel teşekkürler!
 
 ---
 
-## 🙌 Credits & Special Thanks / Teşekkürler
-- Special thanks to **oznalln** for their help and support! / Yardımları ve desteği için **oznalln**'a özel teşekkürler!
+<a id="-english"></a>
+## 🇬🇧 English — What is Kira AI?
+
+**Kira** is a standalone Windows desktop AI companion (`Kira.exe`, no Python required) featuring persistent memory, 33 nuanced emotions, a live 3D VTuber (VRM 1.0) avatar, natural bilingual (EN + TR) voice chat, autonomous reading & research, and strict Anti-Cheat Game Safe Mode.
+
+Every fresh installation starts with **zero memories and zero personal data**. Your memories, evolving personality, books, custom avatars, and API keys stay strictly on your own PC inside `%LOCALAPPDATA%\Kira\`.
+
+### ✨ Key Features
+
+- **🎭 Live 3D VTuber Avatar (VRM 1.0) & Motion Studio:** Emotion-driven facial expressions and natural gaze, custom `.vrm` avatar support, Mixamo `.fbx`/`.vrma` animation import, webcam-based **Motion Studio**, and a compact **Floating Orb** desktop mode.
+- **💛 33 Emotions & Dynamic Mood Climate:** Rich mixed-emotion inner life (joy, curiosity, dry wit, melancholy, skepticism, awe, warmth, guardedness, etc.) with emotional homeostasis and automatic empathy lock during genuine user distress.
+- **🧠 Long-Term Memory, Knowledge Graph & 30-Day Rollback:** Vector memory + bi-temporal Knowledge Graph with contradiction handling. If Kira's personality ever drifts, atomically roll back to any snapshot from the past 30 days **without losing memories or journal entries**.
+- **🎙️ Natural Bilingual Voice Chat (EN + TR) & Barge-In:** Seamless English-Turkish code-switching via Whisper STT, instant barge-in interruption, built-in offline **Piper TTS**, and optional expressive **Fish Audio** voice support.
+- **📚 Autonomous Book Reading & Web Research:** Reads open-access books and PDFs sequentially in the background with smart anti-duplicate tracking, and explores curiosity topics with structured reports.
+- **🛡️ Anti-Cheat Game Safe Mode:** Automatically detects Vanguard (Valorant/LoL), Easy Anti-Cheat, BattlEye, and Path of Exile 2 — instantly locking input simulation, screen capture, and process inspection while keeping voice, Spotify Web API, and web search safe.
+- **🖥️ 6-Workspace Desktop Launcher:** Dedicated Chat, Memory, Personality, Books, Tools, and Settings workspaces; live `EN | TR` language switch, 3 themes, and permission-gated (`Off / Ask / On`) desktop tools.
+- **🎵 Integrations & Multi-Provider Brain:** Spotify Premium & YouTube control, external MCP server bridge, Telegram mobile bridge, and automatic failover across **Google Gemini, NVIDIA NIM, and local Ollama (`qwen3.5:9b`)** — works 100% free-tier or completely offline.
+- **⬆️ One-Click Auto-Updater:** When a new release ships, click **`⬆ Update`** in the sidebar — Kira downloads, verifies ZIP CRC & security checks, updates only the app binaries, and restarts with your brain untouched.
+
+### 🚀 Quick Start (Ready in 2 Minutes)
+
+1. Download **`Kira_AI_Assistant.zip`** from the **[Latest Release](https://github.com/BanGaiden/KiraAi-Releases/releases/latest)**.
+2. **Extract** the ZIP anywhere on your PC (Unicode paths supported).
+3. Open the extracted **`Kira_Friend`** folder and double-click **`Kira.exe`** (no Python needed).
+4. Open **Settings** inside Kira to add your free **Google Gemini** or **NVIDIA NIM** API key *(or run 100% offline with local **Ollama** + built-in **Piper TTS**)*.
+
+### ⬆️ Updating (Existing Users)
+
+- Open Kira and click **`⬆ Update`** in the left sidebar.
+- Your memories, personality, books, custom avatars, and API keys live safely in `%LOCALAPPDATA%\Kira\` and are **never erased**.
+
+### 🔒 Privacy & Security
+
+- This repository distributes clean standalone release packages only.
+- Zero API keys, credentials, or personal data are bundled in any release.
+- All personal data remains local on your machine.
+
+### 🙏 Credits & Special Thanks
+
+- Special thanks to **`oznalln`** for testing, ideas, and feedback!
