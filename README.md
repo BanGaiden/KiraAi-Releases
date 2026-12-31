@@ -77,9 +77,12 @@ Her yeni kurulum **sıfır hafıza ve sıfır kişisel veriyle** başlar; kimsen
 - Paket içinde hiçbir API anahtarı, token veya kişisel veri bulunmaz.
 - Verileriniz yerel bilgisayarınızda kalır ve yalnızca sizin seçtiğiniz yapay zeka sağlayıcısıyla iletişim kurar.
 
-### 🙏 Teşekkür / Credits
+### 🙏 Teşekkür & Telif Hakkı / Credits & License
 
+- **Geliştirici / Created by:** **Mert Şahin (`BanGaiden`)**
 - Geliştirme, test ve geri bildirim desteği için **`oznalln`**'a özel teşekkürler!
+- **Lisans / Telif:** `Copyright © 2026 Mert Şahin (BanGaiden). Tüm Hakları Saklıdır (All Rights Reserved).`  
+  Resmî sürümler kişisel ve ticari olmayan kullanım için ücretsizdir; yazılı izin olmadan kopyalanması, tersine mühendislikle kaynak kodunun çıkarılması, yeniden dağıtılması veya sahiplenilmesi yasaktır (bkz. `LICENSE`).
 
 ---
 
@@ -120,6 +123,9 @@ Every fresh installation starts with **zero memories and zero personal data**. Y
 - Zero API keys, credentials, or personal data are bundled in any release.
 - All personal data remains local on your machine.
 
-### 🙏 Credits & Special Thanks
+### 🙏 Credits & License
 
+- **Created by:** **Mert Şahin (`BanGaiden`)**
 - Special thanks to **`oznalln`** for testing, ideas, and feedback!
+- **Copyright & License:** `Copyright © 2026 Mert Şahin (BanGaiden). All Rights Reserved.`  
+  Official releases are free for personal, non-commercial use. Unauthorized copying, redistribution, reverse engineering, commercial resale, or claiming authorship is prohibited (see `LICENSE`).
